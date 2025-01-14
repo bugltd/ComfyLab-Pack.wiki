@@ -1,1 +1,0 @@
-the list of nodes related to XY Plot
